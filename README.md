@@ -9,34 +9,21 @@ I work on websites and software projects, practice capture-the-flag challenges, 
 
 ## Toolkit
 
-<img src="./assets/toolkit.png" width="100%" alt="Languages: C, Python, Java, JavaScript, TypeScript. Web and apps: HTML/CSS, React, Next.js, FastAPI, Supabase. Systems and tools: Linux, Git, OpenSSH, Nmap, tcpdump.">
+<img src="./assets/toolkit-inventory.png" width="100%" alt="Languages: C, Python, Java, JavaScript, TypeScript. Web and apps: HTML/CSS, React, Next.js, FastAPI, Supabase. Systems and tools: Linux, Git, OpenSSH, Nmap, tcpdump.">
 
 <sub>Technologies used across my projects and hands-on labs.</sub>
 
 ## 01 / Web & Design
 
 <table>
-  <tr>
-    <td valign="top" width="33%">
-      <a href="https://github.com/belproboxing-droid/BEL"><img src="./assets/bel.png" alt="Pixel-art boxing ring and gloves" width="100%"></a><br>
-      <strong><a href="https://github.com/belproboxing-droid/BEL">BEL — Boxing Entertainment League</a></strong><br>
-      Frontend development and design iterations.
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/sundara-vadivel/bigstagecrafts"><img src="./assets/bsc.png" alt="Pixel-art event stage with theatrical lighting" width="100%"></a><br>
-      <strong><a href="https://github.com/sundara-vadivel/bigstagecrafts">Big Stage Crafts</a></strong><br>
-      Website layout, typography, transitions, hero sections and media gallery.<br>
-      <sub><a href="https://github.com/sundara-vadivel/bigstagecrafts/commit/b42a5e44f83efbb189da8056b2b87de9820d0ebf">Example commit</a></sub>
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/sundara-vadivel/mass_legal"><img src="./assets/mass.png" alt="Pixel-art advocate's study with law books and scales" width="100%"></a><br>
-      <strong><a href="https://github.com/sundara-vadivel/mass_legal">MASS Legal Associates</a></strong><br>
-      Collaborative professional website project. Frontend layout and animation work.
-    </td>
-  </tr>
+  <thead><tr><th align="left" width="33%">Project</th><th align="left">Contribution</th></tr></thead>
+  <tbody>
+    <tr><td><strong><a href="https://github.com/belproboxing-droid/BEL">BEL — Boxing Entertainment League</a></strong></td><td>Frontend development and design iterations for the boxing entertainment website.</td></tr>
+    <tr><td><strong><a href="https://github.com/sundara-vadivel/bigstagecrafts">Big Stage Crafts</a></strong></td><td>Website layout, typography, transitions, hero sections and media gallery. <a href="https://github.com/sundara-vadivel/bigstagecrafts/commit/b42a5e44f83efbb189da8056b2b87de9820d0ebf">Example commit</a></td></tr>
+    <tr><td><strong><a href="https://github.com/sundara-vadivel/mass_legal">MASS Legal Associates</a></strong></td><td>Collaborative professional website project; frontend layout and animation work.</td></tr>
+  </tbody>
 </table>
 
-<sub>Illustrations represent the projects; they are not website screenshots.</sub>
 
 ## 02 / Application Development
 
@@ -62,7 +49,3 @@ I work on websites and software projects, practice capture-the-flag challenges, 
 
 <sub>Currently exploring Linux internals and Docker.</sub>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/shelf.png">
-  <img src="./assets/shelf.gif" width="100%" alt="A cozy pixel-art shelf with a mechanical power core, owl, clock, playing card, sword, and chemistry flask.">
-</picture>
